@@ -1,4 +1,4 @@
-import { readFile, writeFile, readdir, unlink } from "node:fs/promises";
+import { readFile, writeFile } from "node:fs/promises";
 import { createHash } from "node:crypto";
 import { dirname, basename, join } from "node:path";
 
@@ -54,22 +54,18 @@ ${compact?'':`<g class="recent" display="none"><g font-weight="700">${text(44,57
 }
 const desktop=render(false), mobile=render(true);
 
-// Nombres según el contenido: GitHub no puede servir una versión vieja en caché.
+// URL estable para que los README en caché sigan apuntando a un recurso válido.
 const dir = dirname(output), stem = basename(output, ".svg");
 const hash = markup => createHash("sha256").update(markup).digest("hex").slice(0, 12);
 const files = { [stem]: desktop, [`${stem}-mobile`]: mobile };
 const names = {};
 for (const [name, markup] of Object.entries(files)) {
   await writeFile(join(dir, `${name}.svg`), markup);
-  names[name] = `${name}-${hash(markup)}.svg`;
-  await writeFile(join(dir, names[name]), markup);
-}
-for (const file of await readdir(dir)) {
-  if (new RegExp(`^${stem}(?:-mobile)?-[a-f0-9]{12}\\.svg$`).test(file) && !Object.values(names).includes(file)) await unlink(join(dir, file));
+  names[name] = `${name}.svg?v=${hash(markup)}`;
 }
 const readme = await readFile("README.md", "utf8");
 const next = readme
-  .replace(new RegExp(`assets/${stem}-mobile(?:-[a-f0-9]{12})?\\.svg(?:\\?v=\\d+)?`, "g"), `assets/${names[`${stem}-mobile`]}`)
-  .replace(new RegExp(`assets/${stem}(?:-[a-f0-9]{12})?\\.svg(?:\\?v=\\d+)?`, "g"), `assets/${names[stem]}`);
+  .replace(new RegExp(`assets/${stem}-mobile(?:-[a-f0-9]{12})?\\.svg(?:\\?v=[a-f0-9]+)?`, "g"), `assets/${names[`${stem}-mobile`]}`)
+  .replace(new RegExp(`assets/${stem}(?:-[a-f0-9]{12})?\\.svg(?:\\?v=[a-f0-9]+)?`, "g"), `assets/${names[stem]}`);
 if (next !== readme) await writeFile("README.md", next);
 console.log(`Rendered activity card: ${calendar.totalContributions} contributions`);

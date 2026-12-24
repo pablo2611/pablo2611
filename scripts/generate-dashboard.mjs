@@ -1,5 +1,5 @@
 import { TECH } from './tech-icons.mjs';
-import { readFile, writeFile, mkdir, readdir, unlink } from 'node:fs/promises';
+import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
 import { LANGUAGE_ICONS } from './language-icons.mjs';
 
@@ -102,17 +102,14 @@ const grid = `<svg xmlns="http://www.w3.org/2000/svg" width="896" height="496" v
 const mobile = `<svg xmlns="http://www.w3.org/2000/svg" width="440" height="1008" viewBox="0 0 440 1008" role="img"><title>Dashboard de Pablo Sánchez en formato móvil</title>${tiles.map((tile,i)=>tileAt(tile,0,i*256)).join('')}</svg>`;
 await writeFile('assets/dashboard-grid.svg',grid);
 await writeFile('assets/dashboard-mobile.svg',mobile);
-// A content-addressed filename prevents GitHub and browser caches from serving an older card.
+// Keep paths stable across cached profile revisions.
 const gridHash = createHash('sha256').update(grid).digest('hex').slice(0, 12);
 const mobileHash = createHash('sha256').update(mobile).digest('hex').slice(0, 12);
-await writeFile(`assets/dashboard-grid-${gridHash}.svg`, grid);
-await writeFile(`assets/dashboard-mobile-${mobileHash}.svg`, mobile);
-for (const file of await readdir('assets')) if (/^dashboard-(grid|mobile)-[a-f0-9]{12}\.svg$/.test(file) && ![`dashboard-grid-${gridHash}.svg`,`dashboard-mobile-${mobileHash}.svg`].includes(file)) await unlink(`assets/${file}`);
 const readme = await readFile('README.md', 'utf8');
 const nextReadme = readme
   .replace(/(assets\/dashboard-(?:stats|languages|activity|skills)\.svg)(?:\?v=[a-f0-9]+)?/g, `$1?v=${gridHash}`)
-  .replace(/(?:https:\/\/raw\.githubusercontent\.com\/pablo2611\/pablo2611\/main\/)?assets\/dashboard-grid(?:-[a-f0-9]{12})?\.svg(?:\?v=\d+)?/g, `https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-grid-${gridHash}.svg`)
-  .replace(/(?:https:\/\/raw\.githubusercontent\.com\/pablo2611\/pablo2611\/main\/)?assets\/dashboard-mobile(?:-[a-f0-9]{12})?\.svg(?:\?v=\d+)?/g, `https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile-${mobileHash}.svg`);
+  .replace(/(?:https:\/\/raw\.githubusercontent\.com\/pablo2611\/pablo2611\/main\/)?assets\/dashboard-grid(?:-[a-f0-9]{12})?\.svg(?:\?v=[a-f0-9]+)?/g, `https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-grid.svg?v=${gridHash}`)
+  .replace(/(?:https:\/\/raw\.githubusercontent\.com\/pablo2611\/pablo2611\/main\/)?assets\/dashboard-mobile(?:-[a-f0-9]{12})?\.svg(?:\?v=[a-f0-9]+)?/g, `https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=${mobileHash}`);
 if (nextReadme !== readme) await writeFile('README.md', nextReadme);
 await mkdir('showcase/public/dashboard',{recursive:true});
 for (const [name,markup] of Object.entries({hero,'hero-compact':header(true),stats,languages:language,activity,skills})) await writeFile(`showcase/public/dashboard/${name}.svg`,markup);
