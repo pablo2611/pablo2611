@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="880" height="252" viewBox="0 0 880 252" role="img" font-family="Arial, sans-serif">
-<title>Pablo Sánchez · Estudiante de Ingeniería de Software en Panamá</title>
+<title>Pablo Sánchez · Ingeniería de Software en Panamá</title>
 <defs><linearGradient id="cover" x2="1" y2="1"><stop stop-color="#101f35"/><stop offset="1" stop-color="#09121f"/></linearGradient></defs>
 <rect x=".75" y=".75" width="878.5" height="250.5" rx="19" fill="url(#cover)" stroke="#2a405d" stroke-width="1.5"/>
 
@@ -16,6 +16,6 @@
       <path d="M0 16L8 0H14L6 16ZM11 16L19 0H25L17 16Z" fill="#55bcff"/>
       <text x="37" y="14" fill="#76d6ff" font-size="14" font-weight="700" letter-spacing="2">PABLO2611</text>
       <text y="89" font-weight="700" letter-spacing="-2" font-size="63" fill="#f3f8ff">Pablo Sánchez</text>
-      <text x="1" y="131" font-size="23" fill="#f3f8ff" font-weight="400" text-anchor="start">Estudiante de Ingeniería de Software</text>
+      <text x="1" y="131" font-size="23" fill="#f3f8ff" font-weight="400" text-anchor="start">Ingeniería de Software</text>
       <text x="1" y="166" font-size="17" fill="#b0c3dc" font-weight="400" text-anchor="start">UTP   ·   Panamá</text>
     </g></svg>

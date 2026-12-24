@@ -1,4 +1,4 @@
-<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg" width="100%" alt="Pablo Sánchez · Estudiante de Ingeniería de Software en la UTP · Panamá" /></a>
+<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg?v=2" width="100%" alt="Pablo Sánchez · Ingeniería de Software · UTP · Panamá" /></a>
 
 <p align="center">
   <a href="https://pablo-sanchez-portafolio.vercel.app"><img src="assets/buttons/web.svg" alt="Portafolio · Web" /></a>
@@ -6,7 +6,7 @@
   <a href="https://pablo2611.github.io/pablo2611/"><img src="assets/buttons/dashboard.svg" alt="Dashboard · Abrir" /></a>
 </p>
 
-Soy estudiante de Ingeniería de Software en la UTP, Panamá. Me gusta convertir datos en experiencias que se puedan explorar. Trabajo con **React y TypeScript** para la web y con **Python y Linux** para crear bots, automatizar tareas y administrar servidores.
+Me gusta convertir datos en experiencias que se puedan explorar. Trabajo con **React y TypeScript** para la web y con **Python y Linux** para crear bots, automatizar tareas y administrar servidores.
 
 ## Proyectos destacados
 
