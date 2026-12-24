@@ -1,4 +1,4 @@
-<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg?v=2" width="100%" alt="Pablo Sánchez · Ingeniería de Software · UTP · Panamá" /></a>
+<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg?v=3" width="100%" alt="Pablo Sánchez · Desarrollador full stack · UTP · Panamá" /></a>
 
 <p align="center">
   <a href="https://pablo-sanchez-portafolio.vercel.app"><img src="assets/buttons/web.svg" alt="Portafolio · Web" /></a>
@@ -6,7 +6,11 @@
   <a href="https://pablo2611.github.io/pablo2611/"><img src="assets/buttons/dashboard.svg" alt="Dashboard · Abrir" /></a>
 </p>
 
-Me gusta convertir datos en experiencias que se puedan explorar. Trabajo con **React y TypeScript** para la web y con **Python y Linux** para crear bots, automatizar tareas y administrar servidores.
+Desarrollo aplicaciones web de principio a fin, desde la interfaz que ves hasta los servicios que procesan los datos y los servidores donde se ejecutan.
+
+- **Frontend y 3D** · Creo mapas interactivos y visualizaciones con React, TypeScript y Three.js.
+- **Backend y automatización** · Desarrollo APIs y bots de Telegram con Python. Integro modelos de IA y conecto servicios con n8n.
+- **Infraestructura** · Despliego aplicaciones en servidores Linux con Docker y Nginx. Reviso los registros y monitorizo los servicios.
 
 ## Proyectos destacados
 

@@ -38,7 +38,7 @@ function header(small) {
   const w=small?440:880, h=small?216:252;
   const ribbon = Array.from({length:42},(_,i)=>
     `<path d="M385 ${190+i*2} C530 ${212+i*2} 548 ${-48+i*7} 672 ${83+i*2} S824 ${208-i*6} 910 ${12+i*2}" />`).join('');
-  return panel('cover','Pablo Sánchez · Ingeniería de Software en Panamá',`
+  return panel('cover','Pablo Sánchez · Desarrollador full stack en Panamá',`
     <defs>
       <linearGradient id="wave"><stop stop-color="#388aff" stop-opacity="0"/><stop offset=".38" stop-color="#226dff"/><stop offset=".75" stop-color="#85eaff"/><stop offset="1" stop-color="#2360fd"/></linearGradient>
       <clipPath id="frame"><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="19"/></clipPath>
@@ -47,12 +47,12 @@ function header(small) {
     <g clip-path="url(#frame)"><g class="${small?'static':'coverWave'}" transform="${small?'translate(36 131) scale(.47)':'translate(0 0)'}">
       <g stroke="url(#wave)" fill="none" stroke-width="1.45" class="signal">${ribbon}</g>
     </g></g>
-${small?'':'<g class="compact" display="none" font-weight="700"><text x="40" y="118" fill="#f3f8ff" font-size="80">Pablo Sánchez</text><text x="43" y="181" fill="#bfeaff" font-size="36">Ingeniería de Software · UTP</text></g>'}
+${small?'':'<g class="compact" display="none" font-weight="700"><text x="40" y="118" fill="#f3f8ff" font-size="80">Pablo Sánchez</text><text x="43" y="181" fill="#bfeaff" font-size="36">Desarrollador full stack</text></g>'}
     <g class="${small?'static':'intro'}" transform="translate(${small?24:42} ${small?26:42})">
       <path d="M0 16L8 0H14L6 16ZM11 16L19 0H25L17 16Z" fill="#55bcff"/>
       <text x="37" y="14" fill="${blue}" font-size="14" font-weight="700" letter-spacing="2">PABLO2611</text>
       <text y="${small?73:89}" font-weight="700" letter-spacing="-2" font-size="${small?48:63}" fill="${ink}">Pablo Sánchez</text>
-      ${txt(1,small?107:131,'Ingeniería de Software',small?20:23)}
+      ${txt(1,small?107:131,'Desarrollador full stack',small?20:23)}
       ${txt(1,small?140:166,'UTP   ·   Panamá',17,muted)}
     </g>`,w,h);
 }

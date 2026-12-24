@@ -31,10 +31,10 @@ export default function Home() {
       </nav>
 
       <header className="dashboard-intro">
-        <h1 className="sr-only">Pablo Sánchez — Ideas conectadas. Sistemas que responden.</h1>
+        <h1 className="sr-only">Pablo Sánchez — Desarrollador full stack</h1>
         <picture>
           <source media="(max-width: 650px)" srcSet="/pablo2611/dashboard/hero-compact.svg" />
-          <img src="/pablo2611/dashboard/hero.svg" width="880" height="252" alt="Pablo Sánchez · Ingeniería de Software · UTP · Panamá" />
+          <img src="/pablo2611/dashboard/hero.svg" width="880" height="252" alt="Pablo Sánchez · Desarrollador full stack · UTP · Panamá" />
         </picture>
       </header>
 
