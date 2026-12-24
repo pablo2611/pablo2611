@@ -12,101 +12,47 @@ const weeks = calendar.weeks;
 const days = weeks.flatMap(week => week.contributionDays);
 const latest = days.at(-1).date;
 const recent = count => days.filter(day => (Date.parse(latest) - Date.parse(day.date)) / 86400000 < count).reduce((sum, day) => sum + day.contributionCount, 0);
-const activeDays = days.filter(day => day.contributionCount > 0).length;
+
 const updated = new Intl.DateTimeFormat("es-PA", {day:"2-digit",month:"short",hour:"2-digit",minute:"2-digit",timeZone:"America/Panama"}).format(new Date());
 const escape = value => String(value).replace(/[&<>"']/g, char => ({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&apos;"})[char]);
 
-// Paleta estilo Apple: del gris azulado al azul del sistema y al cian claro.
-const colors = {NONE:"#1a2432",FIRST_QUARTILE:"#0c3a6b",SECOND_QUARTILE:"#0a5cb5",THIRD_QUARTILE:"#0a84ff",FOURTH_QUARTILE:"#64d2ff"};
-const glowing = new Set(["THIRD_QUARTILE","FOURTH_QUARTILE"]);
-const FONT = "-apple-system,BlinkMacSystemFont,'SF Pro Display','SF Pro Text','Segoe UI',Helvetica,Arial,sans-serif";
-
-const defs = `<defs>
-<linearGradient id="surface" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#121b28"/><stop offset="1" stop-color="#0a1019"/></linearGradient>
-<linearGradient id="sheen" x1="0" x2="1"><stop stop-color="#fff" stop-opacity="0"/><stop offset=".5" stop-color="#fff" stop-opacity=".14"/><stop offset="1" stop-color="#fff" stop-opacity="0"/></linearGradient>
-<linearGradient id="blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#64d2ff"/><stop offset="1" stop-color="#0a84ff"/></linearGradient>
-<radialGradient id="ambient" cx=".85" cy="0" r=".9"><stop stop-color="#0a84ff" stop-opacity=".16"/><stop offset="1" stop-color="#0a84ff" stop-opacity="0"/></radialGradient>
-<filter id="glow" x="-100%" y="-100%" width="300%" height="300%"><feGaussianBlur stdDeviation="2.2" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
-<style>
-text{font-family:${FONT}}
-.title{fill:#f5f5f7;font-size:18px;font-weight:600;letter-spacing:-.2px}
-.sub{fill:#8e9bb0;font-size:12px}
-.label{fill:#6f7d92;font-size:11px}
-.num{fill:#f5f5f7;font-size:22px;font-weight:600;letter-spacing:-.4px}
-.big{font-size:34px;font-weight:700;letter-spacing:-1px}
-.cell{animation:flow 6s cubic-bezier(.45,0,.2,1) infinite}
-.bar{transform-box:fill-box;transform-origin:center bottom;animation:bars 2.6s cubic-bezier(.45,0,.2,1) infinite alternate}
-@keyframes flow{0%,100%{opacity:1}50%{opacity:.55}}
-@keyframes bars{from{transform:scaleY(.6)}to{transform:scaleY(1)}}
-@media(prefers-reduced-motion:reduce){.cell,.bar{animation:none}}
-</style></defs>`;
-
-const icon = (x, y) => `<rect x="${x}" y="${y}" width="38" height="38" rx="10" fill="url(#blue)"/>` +
-  [12,20,15,18].map((h,i) => `<rect class="bar" x="${x+9+i*6}" y="${y+29-h}" width="3" height="${h}" rx="1.5" fill="#fff" style="animation-delay:${i*.2}s"/>`).join("");
-
-const cell = (day, cx, cy, col) => {
-  const level = day.contributionLevel in colors ? day.contributionLevel : "NONE";
-  return `<rect class="cell" x="${cx}" y="${cy}" width="9.5" height="9.5" rx="3" fill="${colors[level]}"${glowing.has(level) ? ' filter="url(#glow)"' : ""} style="animation-delay:${(col*.09).toFixed(2)}s"><title>${day.contributionCount} contribuciones / ${day.date}</title></rect>`;
-};
-
-const monthLabels = (list, x0, step, y) => {
-  const labels = []; let last = "", lastCol = -99;
-  list.forEach((week, i) => {
-    const date = new Date(`${week.firstDay}T00:00:00Z`);
-    const month = date.toLocaleString("es",{month:"short",timeZone:"UTC"}).replace(".", "");
-    if (i === 0 && date.getUTCDate() > 7) return;
-    if (month !== last && i - lastCol >= 3) { labels.push(`<text x="${x0+i*step}" y="${y}" class="label">${escape(month)}</text>`); last = month; lastCol = i; }
-  });
-  return labels.join("");
-};
-
-const legend = (x, y) => `<text x="${x}" y="${y+9}" class="label" text-anchor="end">Menos</text>` +
-  Object.values(colors).map((c,i) => `<rect x="${x+8+i*14}" y="${y}" width="10" height="10" rx="3" fill="${c}"/>`).join("") +
-  `<text x="${x+8+5*14+4}" y="${y+9}" class="label">Más</text>`;
-
-// Escritorio
-const step = 12, gx = 86, gy = 112;
-const desktop = `<svg xmlns="http://www.w3.org/2000/svg" width="760" height="286" viewBox="0 0 760 286" role="img" aria-labelledby="title description">
-<title id="title">Actividad en GitHub</title><desc id="description">Contribuciones reales de Pablo Sánchez. Fuente GitHub API. Actualización cada seis horas.</desc>
-${defs}
-<rect x=".5" y=".5" width="759" height="285" rx="22" fill="url(#surface)" stroke="#ffffff" stroke-opacity=".08"/>
-<rect x=".5" y=".5" width="759" height="285" rx="22" fill="url(#ambient)"/>
-<path d="M60 1H700" stroke="url(#sheen)"/>
-${icon(30,28)}
-<text x="82" y="44" class="title">Actividad en GitHub</text><text x="82" y="63" class="sub">Actualizado ${escape(updated)} · Panamá</text>
-<text x="730" y="52" text-anchor="end" class="big" fill="url(#blue)">${calendar.totalContributions}</text><text x="730" y="70" text-anchor="end" class="sub">contribuciones en 12 meses</text>
-${monthLabels(weeks, gx, step, 100)}
-<text x="50" y="132" class="label">Lun</text><text x="50" y="156" class="label">Mié</text><text x="50" y="180" class="label">Vie</text>
-<g>${weeks.flatMap((week,col) => week.contributionDays.map(day => cell(day, gx+col*step, gy+day.weekday*step, col))).join("")}</g>
-<path d="M30 214H730" stroke="#ffffff" stroke-opacity=".07"/>
-<text x="30" y="246" class="num">${recent(7)}</text><text x="30" y="264" class="sub">últimos 7 días</text>
-<path d="M150 230v34" stroke="#ffffff" stroke-opacity=".07"/>
-<text x="172" y="246" class="num">${recent(30)}</text><text x="172" y="264" class="sub">últimos 30 días</text>
-<path d="M300 230v34" stroke="#ffffff" stroke-opacity=".07"/>
-<text x="322" y="246" class="num">${activeDays}</text><text x="322" y="264" class="sub">días activos en el año</text>
-${legend(626, 250)}
-</svg>`;
-
-// Móvil
-const mobileWeeks = weeks.slice(-26);
-const mobile = `<svg xmlns="http://www.w3.org/2000/svg" width="380" height="340" viewBox="0 0 380 340" role="img" aria-labelledby="title description">
-<title id="title">Actividad en GitHub</title><desc id="description">${calendar.totalContributions} contribuciones en doce meses. Calendario de las 26 semanas más recientes.</desc>
-${defs}
-<rect x=".5" y=".5" width="379" height="339" rx="22" fill="url(#surface)" stroke="#ffffff" stroke-opacity=".08"/>
-<rect x=".5" y=".5" width="379" height="339" rx="22" fill="url(#ambient)"/>
-<path d="M40 1H340" stroke="url(#sheen)"/>
-${icon(22,22)}
-<text x="72" y="38" class="title" style="font-size:16px">Actividad</text><text x="72" y="55" class="sub">${escape(updated)} · Panamá</text>
-<text x="356" y="46" text-anchor="end" class="big" style="font-size:30px" fill="url(#blue)">${calendar.totalContributions}</text><text x="356" y="64" text-anchor="end" class="sub">en 12 meses</text>
-${monthLabels(mobileWeeks, 40, 12, 104)}
-<text x="14" y="134" class="label">L</text><text x="14" y="158" class="label">M</text><text x="14" y="182" class="label">V</text>
-<g>${mobileWeeks.flatMap((week,col) => week.contributionDays.map(day => cell(day, 40+col*12, 116+day.weekday*12, col))).join("")}</g>
-<path d="M22 216H358" stroke="#ffffff" stroke-opacity=".07"/>
-<text x="22" y="252" class="num">${recent(7)}</text><text x="22" y="270" class="sub">7 días</text>
-<text x="140" y="252" class="num">${recent(30)}</text><text x="140" y="270" class="sub">30 días</text>
-<text x="258" y="252" class="num">${activeDays}</text><text x="258" y="270" class="sub">días activos</text>
-${legend(262, 304)}
-</svg>`;
+const colors = {NONE:"#1d3047", FIRST_QUARTILE:"#214d91", SECOND_QUARTILE:"#296ee4", THIRD_QUARTILE:"#40abff", FOURTH_QUARTILE:"#87ebff"};
+function render(compact) {
+  const list=compact?weeks.slice(-26):weeks;
+  const width=compact?440:896, x=compact?26:53, step=15;
+  const labels = ['ene','feb','mar','abr','may','jun','jul','ago','sep','oct','nov','dic'];
+  const text=(x,y,str,size=15,fill='#b0c3dc',anchor='start') =>
+    `<text x="${x}" y="${y}" fill="${fill}" font-size="${size}" text-anchor="${anchor}">${str}</text>`;
+  let last=-4;
+  const cells=list.map(({contributionDays:week},i)=>{
+    const left=x+i*step;
+    const first=week.find(d=>d.date.endsWith('-01'));
+    let tag='';
+    if (first && i-last>=3 && left+30<width) {
+      tag=text(left,85,labels[Number(first.date.slice(5,7))-1],14);
+      last=i;
+    }
+    return tag+week.map(d=>`<rect x="${left}" y="${97+step*d.weekday}" width="12" height="12" rx="3" fill="${colors[d.contributionLevel]}"/>`).join('');
+  }).join('');
+  const key=width-165;
+  return `<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="264" viewBox="0 0 ${width} 264" role="img" font-family="Arial,sans-serif">
+    <title>Calendario de contribuciones · ${list.length} semanas</title>
+    <rect x="1" y="1" width="${width-2}" height="262" rx="18" fill="#0c1829" stroke="#2a405d"/>
+${compact?'':'<style>@media(max-width:540px){.calendar{display:none}.recent{display:inline}}</style>'}
+    <g class="${compact?'static':'calendar'}"><g font-weight="700">${text(25,35,'Contribuciones',21,'#f3f8ff')}</g>
+    ${text(25,58,'Últimas '+list.length+' semanas')}
+    ${text(width-25,35,recent(7)+' en 7 días',17,'#76d6ff','end')}
+    ${text(width-25,58,recent(30)+' en 30 días',15,'#b0c3dc','end')}
+    ${cells}
+    ${text(25,235,escape(updated)+' · Panamá',14)}
+    ${text(key-9,235,'Menos',14,'#b0c3dc','end')}
+    ${Object.values(colors).map((color,i)=>`<rect x="${key+i*17}" y="223" width="13" height="13" rx="3" fill="${color}"/>`).join('')}
+    ${text(key+90,235,'Más',14)}
+    </g>
+${compact?'':`<g class="recent" display="none"><g font-weight="700">${text(44,57,"Últimas 26 semanas",34,"#f3f8ff")}</g>${text(850,57,recent(7)+" en 7 días",31,"#76d6ff","end")}<g transform="translate(44 83) scale(2.08 1.5)">${weeks.slice(-26).map((w,i)=>w.contributionDays.map(d=>`<rect x="${i*15}" y="${15*d.weekday}" width="12" height="12" rx="3" fill="${colors[d.contributionLevel]}"/>`).join("")).join("")}</g></g>`}
+  </svg>`;
+}
+const desktop=render(false), mobile=render(true);
 
 // Nombres según el contenido: GitHub no puede servir una versión vieja en caché.
 const dir = dirname(output), stem = basename(output, ".svg");

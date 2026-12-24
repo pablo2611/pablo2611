@@ -10,8 +10,8 @@ const experiences = [
     spotlight: '#5fc9ef55',
   },
   {
-    id: 'otro-plano',
-    name: 'Otro Plano',
+    id: 'forma-studio',
+    name: 'Forma Studio',
     description: 'Escultura digital, diseño y cine en una experiencia inmersiva.',
     spotlight: '#ee89b355',
   },
@@ -21,7 +21,7 @@ export default function Home() {
   return (
     <main className="portfolio">
       <nav className="topbar" aria-label="Navegación principal">
-        <a className="signature" href="https://github.com/pablo2611">
+        <a className="signature" href="https://pablo-sanchez-portafolio.vercel.app">
           Pablo Sánchez
           <span><MapPin size={13} aria-hidden="true" /> Panamá</span>
         </a>
@@ -32,16 +32,19 @@ export default function Home() {
 
       <header className="dashboard-intro">
         <h1 className="sr-only">Pablo Sánchez — Ideas conectadas. Sistemas que responden.</h1>
-        <img src="/pablo2611/dashboard/hero.svg" width="880" height="230" alt="Pablo Sánchez. Ideas conectadas. Sistemas que responden. Panamá · Python · Linux VPS · experiencias web." />
+        <picture>
+          <source media="(max-width: 650px)" srcSet="/pablo2611/dashboard/hero-compact.svg" />
+          <img src="/pablo2611/dashboard/hero.svg" width="880" height="252" alt="Pablo Sánchez · Estudiante de Ingeniería de Software en la UTP · Panamá" />
+        </picture>
       </header>
 
       <section className="dashboard-section" aria-labelledby="dashboard-heading">
-        <h2 id="dashboard-heading">Ingeniería en movimiento</h2>
+        <h2 id="dashboard-heading">Actividad y tecnologías</h2>
         <div className="dashboard-grid">
-          <a href="https://github.com/pablo2611?tab=overview" aria-label="Ver actividad en GitHub"><img src="/pablo2611/dashboard/stats.svg" width="440" height="230" alt="Actividad real y repositorios públicos de Pablo" /></a>
+          <a href="https://github.com/pablo2611?tab=overview" aria-label="Ver actividad en GitHub"><img src="/pablo2611/dashboard/stats.svg" width="440" height="240" alt="Actividad real y repositorios públicos de Pablo" /></a>
           <a href="https://github.com/pablo2611?tab=repositories" aria-label="Explorar repositorios y lenguajes"><img src="/pablo2611/dashboard/languages.svg" width="440" height="240" alt="Distribución real de lenguajes en repositorios propios" /></a>
-          <a href="https://github.com/pablo2611?tab=overview" aria-label="Ver contribuciones recientes"><img src="/pablo2611/dashboard/activity.svg" width="440" height="230" alt="Gráfica de contribuciones durante el último mes" /></a>
-          <a href="https://github.com/pablo2611?tab=repositories" aria-label="Explorar proyectos de automatización"><img src="/pablo2611/dashboard/skills.svg" width="440" height="230" alt="Telegram, Python, IA, Linux, n8n y React" /></a>
+          <a href="https://github.com/pablo2611?tab=overview" aria-label="Ver contribuciones recientes"><img src="/pablo2611/dashboard/activity.svg" width="440" height="240" alt="Gráfica de contribuciones durante el último mes" /></a>
+          <a href="https://github.com/pablo2611?tab=repositories" aria-label="Explorar proyectos de automatización"><img src="/pablo2611/dashboard/skills.svg" width="440" height="240" alt="Telegram, Python, IA, Linux, n8n y React" /></a>
         </div>
         <p className="dashboard-source">Datos públicos de GitHub · actualización cada seis horas · lenguajes por tamaño de código en repositorios propios.</p>
       </section>

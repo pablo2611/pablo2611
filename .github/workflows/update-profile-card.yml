@@ -10,6 +10,7 @@ on:
       - "scripts/generate-activity-card.mjs"
       - "scripts/generate-dashboard.mjs"
       - "scripts/language-icons.mjs"
+      - "scripts/tech-icons.mjs"
 
 permissions:
   contents: write
@@ -23,7 +24,7 @@ jobs:
         env:
           GH_TOKEN: ${{ github.token }}
         run: |
-          gh api graphql -f query='query { user(login: "pablo2611") { contributionsCollection { contributionCalendar { totalContributions weeks { firstDay contributionDays { date weekday contributionCount contributionLevel } } } } repositories(first:100, ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false) { nodes { name stargazerCount languages(first:8, orderBy:{field:SIZE,direction:DESC}) { edges { size node { name color } } } } } } }' > calendar.json
+          gh api graphql -f query='query { user(login: "pablo2611") { contributionsCollection { contributionCalendar { totalContributions weeks { firstDay contributionDays { date weekday contributionCount contributionLevel } } } } repositories(first:100, ownerAffiliations:OWNER, privacy:PUBLIC, isFork:false) { nodes { name stargazerCount languages(first:100, orderBy:{field:SIZE,direction:DESC}) { edges { size node { name color } } } } } } }' > calendar.json
       - name: Render activity card
         run: node scripts/generate-activity-card.mjs calendar.json assets/activity-heatmap.svg
       - name: Render animated dashboard
