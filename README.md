@@ -6,11 +6,9 @@
   <a href="https://pablo2611.github.io/pablo2611/"><img src="assets/buttons/dashboard.svg" alt="Dashboard · Abrir" /></a>
 </p>
 
-Desarrollo aplicaciones web de principio a fin, desde la interfaz que ves hasta los servicios que procesan los datos y los servidores donde se ejecutan.
-
-- **Frontend y 3D** · Creo mapas interactivos y visualizaciones con React, TypeScript y Three.js.
-- **Backend y automatización** · Desarrollo APIs y bots de Telegram con Python. Integro modelos de IA y conecto servicios con n8n.
-- **Infraestructura** · Despliego aplicaciones en servidores Linux con Docker y Nginx. Reviso los registros y monitorizo los servicios.
+<p align="center">
+  <img src="assets/areas-web.svg" width="388" alt="Frontend y 3D · Backend y APIs" />&#8203;<img src="assets/areas-systems.svg" width="388" alt="Bots e IA · Linux y VPS" />
+</p>
 
 ## Proyectos destacados
 
@@ -43,4 +41,4 @@ Desarrollo aplicaciones web de principio a fin, desde la interfaz que ves hasta 
   <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=e620a4f19e9f"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
 </p>
 
-<sub>Actualización programada cada seis horas. Repositorios públicos propios sin forks. Los porcentajes comparan los bytes de los cinco lenguajes principales.</sub>
+<sub>Cada 6 h · Repositorios públicos propios sin forks · 5 lenguajes principales por bytes</sub>
