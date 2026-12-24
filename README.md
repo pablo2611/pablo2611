@@ -1,4 +1,4 @@
-<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg?v=4" width="100%" alt="Pablo Sánchez · Desarrollador full stack · UTP · Panamá" /></a>
+<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/4cc7cd454e4b54f63d7a9b08b12b4c8e72e5a7a7/assets/dashboard-hero.svg" width="100%" alt="Pablo Sánchez · Desarrollador full stack · UTP · Panamá" /></a>
 
 <p align="center">
   <a href="https://pablo-sanchez-portafolio.vercel.app"><img src="assets/buttons/web.svg" alt="Portafolio · Web" /></a>
@@ -7,7 +7,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/areas-web.svg?v=2" width="388" alt="Frontend y 3D · Backend y APIs" />&#8203;<img src="assets/areas-systems.svg?v=2" width="388" alt="Bots e IA · Linux y VPS" />
+  <img src="https://raw.githubusercontent.com/pablo2611/pablo2611/4cc7cd454e4b54f63d7a9b08b12b4c8e72e5a7a7/assets/areas-web.svg" width="388" alt="Frontend y 3D · Backend y APIs" />&#8203;<img src="https://raw.githubusercontent.com/pablo2611/pablo2611/4cc7cd454e4b54f63d7a9b08b12b4c8e72e5a7a7/assets/areas-systems.svg" width="388" alt="Bots e IA · Linux y VPS" />
 </p>
 
 ## Proyectos destacados
