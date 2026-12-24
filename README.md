@@ -26,19 +26,19 @@
 ## Actividad y tecnologías
 
 <p align="center">
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-stats.svg?v=732c244966c1" width="380" alt="Actividad anual, repositorios públicos propios y estrellas" /></a> &nbsp;
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-languages.svg?v=732c244966c1" width="380" alt="Cinco lenguajes principales por tamaño de código" /></a>
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-stats.svg?v=0d2607aa847b" width="380" alt="Actividad anual, repositorios públicos propios y estrellas" /></a> &nbsp;
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-languages.svg?v=0d2607aa847b" width="380" alt="Cinco lenguajes principales por tamaño de código" /></a>
 </p>
 <p align="center">
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-activity.svg?v=732c244966c1" width="380" alt="Contribuciones diarias durante los últimos 30 días" /></a> &nbsp;
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-skills.svg?v=732c244966c1" width="380" alt="Web con React, TypeScript y Three.js. Bots con Python, Telegram y n8n. Servidores con Linux, Docker y NGINX." /></a>
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-activity.svg?v=0d2607aa847b" width="380" alt="Contribuciones diarias durante los últimos 30 días" /></a> &nbsp;
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-skills.svg?v=0d2607aa847b" width="380" alt="Web con React, TypeScript y Three.js. Bots con Python, Telegram y n8n. Servidores con Linux, Docker y NGINX." /></a>
 </p>
 
-<a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=ce8507e16c4e" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
+<a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=d59acaa5c3f6" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=eba98ef6c42e"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
-  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=369c3cb4b926"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=f1255b196697"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=d1e634d8ea67"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
 </p>
 
 <sub>Cada 6 h · Repositorios públicos propios sin forks · 5 lenguajes principales por bytes</sub>
