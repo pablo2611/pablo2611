@@ -34,11 +34,11 @@
   <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-skills.svg?v=7586ef120beb" width="380" alt="Web con React, TypeScript y Three.js. Bots con Python, Telegram y n8n. Servidores con Linux, Docker y NGINX." /></a>
 </p>
 
-<a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=0ec44d962b02" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
+<a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=8140826a0300" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=af8faf49feb6"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
-  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=b1c3ab24a3df"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=6f7bd0a78e82"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
 </p>
 
 <sub>Cada 6 h · Repositorios públicos propios sin forks · 5 lenguajes principales por bytes</sub>
