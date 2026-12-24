@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="193" height="24" role="img" aria-label="Calendario · 26 semanas">
+  <title>Calendario · 26 semanas</title>
+  <defs>
+    <clipPath id="edge"><rect width="193" height="24" rx="4"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="white" stop-opacity=".13"/><stop offset="1" stop-opacity=".14"/></linearGradient>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="101" height="24" fill="#414851"/>
+    <rect x="101" width="92" height="24" fill="#60d5f8"/>
+    <rect width="193" height="24" fill="url(#shine)"/>
+  </g>
+  <path fill="#fff" transform="translate(7 5) scale(.58)" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/>
+  <g font-family="Verdana,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="60" y="16.5" fill="white">Calendario</text>
+    <text x="147" y="16.5" fill="#102134" font-weight="bold">26 semanas</text>
+  </g>
+</svg>

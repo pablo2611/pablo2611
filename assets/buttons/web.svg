@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="138" height="24" role="img" aria-label="Portafolio · Web">
+  <title>Portafolio · Web</title>
+  <defs>
+    <clipPath id="edge"><rect width="138" height="24" rx="4"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="white" stop-opacity=".13"/><stop offset="1" stop-opacity=".14"/></linearGradient>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="93" height="24" fill="#414851"/>
+    <rect x="93" width="45" height="24" fill="#60d5f8"/>
+    <rect width="138" height="24" fill="url(#shine)"/>
+  </g>
+  <path fill="#fff" transform="translate(7 5) scale(.58)" d="m12 1.608 12 20.784H0Z"/>
+  <g font-family="Verdana,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="56" y="16.5" fill="white">Portafolio</text>
+    <text x="115.5" y="16.5" fill="#102134" font-weight="bold">Web</text>
+  </g>
+</svg>

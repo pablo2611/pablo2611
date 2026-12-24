@@ -1,4 +1,4 @@
-import { ArrowUpRight, Github, MapPin } from 'lucide-react';
+import { Github, MapPin } from 'lucide-react';
 
 import { SpotlightCard } from '../components/spotlight-card';
 
@@ -26,7 +26,7 @@ export default function Home() {
           <span><MapPin size={13} aria-hidden="true" /> Panamá</span>
         </a>
         <a className="github-link" href="https://github.com/pablo2611">
-          <Github size={17} aria-hidden="true" /> GitHub <ArrowUpRight size={15} aria-hidden="true" />
+          <Github size={17} aria-hidden="true" /> GitHub
         </a>
       </nav>
 
@@ -80,7 +80,7 @@ export default function Home() {
 
       <footer>
         <span>Diseño + ingeniería desde Panamá.</span>
-        <a href="https://github.com/pablo2611">Ver el perfil completo <ArrowUpRight size={14} aria-hidden="true" /></a>
+        <a href="https://github.com/pablo2611">Ver el perfil completo</a>
       </footer>
     </main>
   );

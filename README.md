@@ -1,9 +1,9 @@
 <a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg" width="100%" alt="Pablo Sánchez · Estudiante de Ingeniería de Software en la UTP · Panamá" /></a>
 
 <p align="center">
-  <a href="https://pablo-sanchez-portafolio.vercel.app"><strong>Portafolio ↗</strong></a> &nbsp; · &nbsp;
-  <a href="https://github.com/pablo2611?tab=repositories">Repositorios</a> &nbsp; · &nbsp;
-  <a href="https://pablo2611.github.io/pablo2611/">Dashboard</a>
+  <a href="https://pablo-sanchez-portafolio.vercel.app"><img src="assets/buttons/web.svg" alt="Portafolio · Web" /></a>
+  <a href="https://github.com/pablo2611?tab=repositories"><img src="assets/buttons/github.svg" alt="GitHub · Repositorios" /></a>
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="assets/buttons/dashboard.svg" alt="Dashboard · Abrir" /></a>
 </p>
 
 Soy estudiante de Ingeniería de Software en la UTP, Panamá. Me gusta convertir datos en experiencias que se puedan explorar. Trabajo con **React y TypeScript** para la web y con **Python y Linux** para crear bots, automatizar tareas y administrar servidores.
@@ -19,7 +19,12 @@ Soy estudiante de Ingeniería de Software en la UTP, Panamá. Me gusta convertir
   <a href="https://pablo2611.github.io/forma-studio/"><img src="assets/forma-studio.webp" width="380" alt="Forma Studio · Escultura digital y cine en la web. Abrir demo" /></a>
 </p>
 
-**Código** &nbsp; [Telúrica](https://github.com/pablo2611/telurica) · [Galaxy Explorer](https://github.com/pablo2611/galaxy-explorer-3d) · [AERION](https://github.com/pablo2611/aerion) · [Forma Studio](https://github.com/pablo2611/forma-studio)
+<p align="center">
+  <a href="https://github.com/pablo2611/telurica"><img src="assets/buttons/telurica.svg" alt="Telúrica · Código" /></a>
+  <a href="https://github.com/pablo2611/galaxy-explorer-3d"><img src="assets/buttons/galaxy-explorer-3d.svg" alt="Galaxy Explorer · Código" /></a>
+  <a href="https://github.com/pablo2611/aerion"><img src="assets/buttons/aerion.svg" alt="AERION · Código" /></a>
+  <a href="https://github.com/pablo2611/forma-studio"><img src="assets/buttons/forma-studio.svg" alt="Forma Studio · Código" /></a>
+</p>
 
 ## Actividad y tecnologías
 
@@ -34,6 +39,9 @@ Soy estudiante de Ingeniería de Software en la UTP, Panamá. Me gusta convertir
 
 <a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=b83bfd366b28" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
 
-[Vista compacta](https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=fba63d93f417) · [Calendario de 26 semanas](https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=f8a7c781119e)
+<p align="center">
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=fba63d93f417"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=f8a7c781119e"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
+</p>
 
 <sub>Actualización programada cada seis horas. Repositorios públicos propios sin forks. Los porcentajes comparan los bytes de los cinco lenguajes principales.</sub>

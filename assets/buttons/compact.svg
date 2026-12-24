@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="148" height="24" role="img" aria-label="Panel · Compacto">
+  <title>Panel · Compacto</title>
+  <defs>
+    <clipPath id="edge"><rect width="148" height="24" rx="4"/></clipPath>
+    <linearGradient id="shine" x2="0" y2="1"><stop stop-color="white" stop-opacity=".13"/><stop offset="1" stop-opacity=".14"/></linearGradient>
+  </defs>
+  <g clip-path="url(#edge)">
+    <rect width="67" height="24" fill="#414851"/>
+    <rect x="67" width="81" height="24" fill="#4475dc"/>
+    <rect width="148" height="24" fill="url(#shine)"/>
+  </g>
+  <path fill="#fff" transform="translate(7 5) scale(.58)" d="M2 2h9v9H2zm11 0h9v9h-9zM2 13h9v9H2zm11 0h9v9h-9z"/>
+  <g font-family="Verdana,Arial,sans-serif" font-size="12" text-anchor="middle">
+    <text x="43" y="16.5" fill="white">Panel</text>
+    <text x="107.5" y="16.5" fill="white" font-weight="bold">Compacto</text>
+  </g>
+</svg>
