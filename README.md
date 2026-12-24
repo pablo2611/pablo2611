@@ -32,11 +32,11 @@ Me gusta convertir datos en experiencias que se puedan explorar. Trabajo con **R
   <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-skills.svg?v=122057ac6d6b" width="380" alt="Web con React, TypeScript y Three.js. Bots con Python, Telegram y n8n. Servidores con Linux, Docker y NGINX." /></a>
 </p>
 
-<a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=b83bfd366b28" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
+<a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=35fba7fe560c" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
 
 <p align="center">
   <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=fba63d93f417"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
-  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=f8a7c781119e"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=a05f83c7d6d0"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
 </p>
 
 <sub>Actualización programada cada seis horas. Repositorios públicos propios sin forks. Los porcentajes comparan los bytes de los cinco lenguajes principales.</sub>
