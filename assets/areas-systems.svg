@@ -1,4 +1,14 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="372" height="108" viewBox="0 0 372 108" role="img"><title>Bots e IA · Linux y VPS</title>
+<style>@media(prefers-reduced-motion:no-preference){
+    .head{animation:float 7s ease-in-out infinite}
+    .eyes{transform-origin:18px 27px;animation:blink 7s linear infinite}
+    .led{animation:blinkLED 3.5s ease-in-out infinite}
+    .stream{animation:stream 3.5s linear infinite}
+    @keyframes float{0%,100%{transform:translateY(2px)}50%{transform:translateY(-3px)}}
+    @keyframes blink{0%,38%,42%,46%,50%,100%{transform:scaleY(1)}40%,48%{transform:scaleY(.17)}}
+    @keyframes blinkLED{0%,30%,100%{opacity:1}14%,55%{opacity:.26}}
+    @keyframes stream{0%,75%,100%{opacity:0}20%,50%{opacity:1}75%,100%{transform:translateX(10px)}}
+}</style>
 <svg x="0" xmlns="http://www.w3.org/2000/svg" width="186" height="108" viewBox="0 0 186 108" role="img">
 <title>Bots e IA</title>
 <defs>
@@ -8,7 +18,7 @@
 </defs>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="#0d192a" stroke="#283d58"/>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="url(#bg2)"/>
-<g transform="translate(69 15)"><path d="M24 7v9M3 25v10m42-10v10" stroke="url(#face2)" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="5" r="4" fill="#88ffee"/><rect x="5" y="13" width="38" height="32" rx="11" fill="url(#side2)"/><rect x="5" y="12" width="38" height="29" rx="11" fill="url(#face2)"/><rect x="10" y="18" width="28" height="17" rx="8" fill="#08283f"/><path d="M18 25v4m12-4v4" stroke="#a1fff2" stroke-width="4" stroke-linecap="round"/></g>
+<g transform="translate(69 15)"><g class="head"><path d="M24 7v9M3 25v10m42-10v10" stroke="url(#face2)" stroke-width="4" stroke-linecap="round"/><circle cx="24" cy="5" r="4" fill="#88ffee"/><rect x="5" y="13" width="38" height="32" rx="11" fill="url(#side2)"/><rect x="5" y="12" width="38" height="29" rx="11" fill="url(#face2)"/><rect x="10" y="18" width="28" height="17" rx="8" fill="#08283f"/><path class="eyes" d="M18 25v4m12-4v4" stroke="#a1fff2" stroke-width="4" stroke-linecap="round"/></g></g>
 <text x="93" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#edf6ff">Bots e IA</text>
 </svg>
 <svg x="186" xmlns="http://www.w3.org/2000/svg" width="186" height="108" viewBox="0 0 186 108" role="img">
@@ -20,7 +30,7 @@
 </defs>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="#0d192a" stroke="#283d58"/>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="url(#bg3)"/>
-<g transform="translate(69 15)"><g transform="translate(0 29)"><path d="M3 5 10 0h29l6 5" fill="url(#face3)"/><rect x="3" y="5" width="42" height="13" rx="3" fill="url(#side3)" stroke="#84caff"/><circle cx="10" cy="11.5" r="2" fill="#81ffda"/><path d="M24 11.5h14" stroke="#bfeaff" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(0 10)"><path d="M3 5 10 0h29l6 5" fill="url(#face3)"/><rect x="3" y="5" width="42" height="13" rx="3" fill="url(#side3)" stroke="#84caff"/><circle cx="10" cy="11.5" r="2" fill="#81ffda"/><path d="M24 11.5h14" stroke="#bfeaff" stroke-width="2" stroke-linecap="round"/></g></g>
+<g transform="translate(69 15)"><g transform="translate(0 29)"><path d="M3 5 10 0h29l6 5" fill="url(#face3)"/><rect x="3" y="5" width="42" height="13" rx="3" fill="url(#side3)" stroke="#84caff"/><circle class="led" style="animation-delay:-1s" cx="10" cy="11.5" r="2" fill="#81ffda"/><path d="M21 11.5h17" stroke="#5184b5" stroke-width="2" stroke-linecap="round"/><path class="stream" style="animation-delay:-3s" d="M21 11.5h7" stroke="#bfeaff" stroke-width="2" stroke-linecap="round"/></g><g transform="translate(0 10)"><path d="M3 5 10 0h29l6 5" fill="url(#face3)"/><rect x="3" y="5" width="42" height="13" rx="3" fill="url(#side3)" stroke="#84caff"/><circle class="led" style="animation-delay:-2s" cx="10" cy="11.5" r="2" fill="#81ffda"/><path d="M21 11.5h17" stroke="#5184b5" stroke-width="2" stroke-linecap="round"/><path class="stream" style="animation-delay:-4s" d="M21 11.5h7" stroke="#bfeaff" stroke-width="2" stroke-linecap="round"/></g></g>
 <text x="93" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#edf6ff">Linux y VPS</text>
 </svg>
 </svg>

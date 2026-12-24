@@ -1,3 +1,4 @@
+import { header } from './profile-hero.mjs';
 import { TECH } from './tech-icons.mjs';
 import { readFile, writeFile, mkdir } from 'node:fs/promises';
 import { createHash } from 'node:crypto';
@@ -34,30 +35,9 @@ function panel(id, title, body, w=440, h=240) {
 <rect x=".75" y=".75" width="${w-1.5}" height="${h-1.5}" rx="19" fill="url(#${id})" stroke="#2a405d" stroke-width="1.5"/>
 ${body}</svg>`;
 }
-function header(small) {
-  const w=small?440:880, h=small?216:252;
-  const ribbon = Array.from({length:42},(_,i)=>
-    `<path d="M385 ${190+i*2} C530 ${212+i*2} 548 ${-48+i*7} 672 ${83+i*2} S824 ${208-i*6} 910 ${12+i*2}" />`).join('');
-  return panel('cover','Pablo Sánchez · Desarrollador full stack en Panamá',`
-    <defs>
-      <linearGradient id="wave"><stop stop-color="#388aff" stop-opacity="0"/><stop offset=".38" stop-color="#226dff"/><stop offset=".75" stop-color="#85eaff"/><stop offset="1" stop-color="#2360fd"/></linearGradient>
-      <clipPath id="frame"><rect x="1" y="1" width="${w-2}" height="${h-2}" rx="19"/></clipPath>
-    </defs>
-    <style>@media(max-width:540px){.intro{display:none}.compact{display:inline}.coverWave{transform:translateX(179px)}}@media(prefers-reduced-motion:no-preference){.signal{animation:signal 7s ease-in-out infinite alternate}@keyframes signal{to{opacity:.54}}}</style>
-    <g clip-path="url(#frame)"><g class="${small?'static':'coverWave'}" transform="${small?'translate(36 131) scale(.47)':'translate(0 0)'}">
-      <g stroke="url(#wave)" fill="none" stroke-width="1.45" class="signal">${ribbon}</g>
-    </g></g>
-${small?'':'<g class="compact" display="none" font-weight="700"><text x="40" y="118" fill="#f3f8ff" font-size="80">Pablo Sánchez</text><text x="43" y="181" fill="#bfeaff" font-size="36">Desarrollador full stack</text></g>'}
-    <g class="${small?'static':'intro'}" transform="translate(${small?24:42} ${small?26:42})">
-      <path d="M0 16L8 0H14L6 16ZM11 16L19 0H25L17 16Z" fill="#55bcff"/>
-      <text x="37" y="14" fill="${blue}" font-size="14" font-weight="700" letter-spacing="2">PABLO2611</text>
-      <text y="${small?73:89}" font-weight="700" letter-spacing="-2" font-size="${small?48:63}" fill="${ink}">Pablo Sánchez</text>
-      ${txt(1,small?107:131,'Desarrollador full stack',small?20:23)}
-      ${txt(1,small?140:166,'UTP   ·   Panamá',17,muted)}
-    </g>`,w,h);
-}
-const hero=header(false);
-await writeFile('assets/hero-compact.svg',header(true));
+const hero=header(false,panel,txt);
+const compactHero=header(true,panel,txt);
+await writeFile("assets/hero-compact.svg",compactHero);
 const heading = title => txt(24,36,title,21,ink,700);
 const stats = panel('numbers','Actividad de los últimos doce meses',
   heading('Actividad en GitHub') + txt(416,35,date,14,muted,400,'end') +
@@ -65,33 +45,39 @@ const stats = panel('numbers','Actividad de los últimos doce meses',
     const x=24+206*(i%2), y=i<2?94:181;
     return txt(x,y,v,36,i===0?blue:ink,700)+txt(x,y+24,k,16,muted);
   }).join('')+rect(24,137,392,1,line)+rect(218,60,1,154,line));
+// Reveal the existing bars once. Counts, labels and the geometry of each bar stay fixed.
+const reveal = (markup,order) => `<g class="reveal" style="animation-delay:${order*40}ms">${markup}</g>`;
+const entry = `<style>@media(prefers-reduced-motion:no-preference){
+  .reveal{animation:appear .5s ease-out backwards}
+  @keyframes appear{from{opacity:.2}to{opacity:1}}
+}</style>`;
 const colors=['#509aff','#74ddf9','#ad9afa','#78c4c9','#b3c2df'];
 const language=panel('langs','Distribución por bytes entre los cinco lenguajes principales',
-  heading('Lenguajes') + txt(416,35,'Top 5 por bytes',15,muted,400,'end') +
+  entry+heading('Lenguajes') + txt(416,35,'Top 5 por bytes',15,muted,400,'end') +
   top.map(({name,size},i)=>{
     const y=70+i*35, pct=totalBytes?size/totalBytes:0;
     const path=LANGUAGE_ICONS[name];
     return (path?`<path transform="translate(24 ${y-16}) scale(.82)" fill="${colors[i]}" d="${path}"/>` : rect(25,y-13,14,14,colors[i]))+
       txt(56,y,name.length>15?name.slice(0,14)+'…':name,16,ink,600)+
-      rect(196,y-10,147,8,line,4)+rect(196,y-10,147*pct,8,colors[i],4)+
+      rect(196,y-10,147,8,line,4)+reveal(rect(196,y-10,147*pct,8,colors[i],4),i*2)+
       txt(416,y,(100*pct).toFixed(1)+'%',16,ink,600,'end');
   }).join(''));
 const max=Math.max(1,...recent.map(d=>d.contributionCount));
 const activity=panel('month','Contribuciones diarias de los últimos 30 días',
-  heading('Últimos 30 días')+txt(24,66,sum30+' contribuciones',17,blue,600)+
+  entry+heading('Últimos 30 días')+txt(24,66,sum30+' contribuciones',17,blue,600)+
   [0,.5,1].map(t=>rect(24,189-t*99,392,1,line)).join('')+
   recent.map(({contributionCount:n},i)=>{
     const h=99*n/max;
-    return rect(25+i*13.1,190-(h||3),9,h||3,n===max?blue:n?'#428aff':'#38516e');
+    return reveal(rect(25+i*13.1,190-(h||3),9,h||3,n===max?blue:n?'#428aff':'#38516e'),i);
   }).join('')+txt(24,218,recent[0].date,14,muted)+txt(416,218,date,14,muted,400,'end')+
   txt(416,82,'Pico diario · '+Math.max(...recent.map(d=>d.contributionCount)),14,muted,400,'end'));
 const skills=panel('stack','Web, automatización e infraestructura',
-  heading('Tecnologías')+
+  entry+heading('Tecnologías')+
   [['Web','React','TypeScript','Three.js'],['Bots e IA','Python','Telegram','n8n'],['Servidores','Linux','Docker','NGINX']].map(([label,...items],i)=>{
     const y=81+i*56;
     return txt(24,y,label,16,muted,600)+items.map((name,j)=>{
       const x=142+j*97;
-      return `<path transform="translate(${x} ${y-18}) scale(.92)" d="${TECH[name]}" fill="${blue}"/>`+txt(x+11,y+20,name,14,ink,500,'middle');
+      return reveal(`<path transform="translate(${x} ${y-18}) scale(.92)" d="${TECH[name]}" fill="${blue}"/>`,i*3+j)+txt(x+11,y+20,name,14,ink,500,'middle');
     }).join('');
   }).join(''));
 await mkdir('assets',{recursive:true});
@@ -112,5 +98,5 @@ const nextReadme = readme
   .replace(/(?:https:\/\/raw\.githubusercontent\.com\/pablo2611\/pablo2611\/main\/)?assets\/dashboard-mobile(?:-[a-f0-9]{12})?\.svg(?:\?v=[a-f0-9]+)?/g, `https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=${mobileHash}`);
 if (nextReadme !== readme) await writeFile('README.md', nextReadme);
 await mkdir('showcase/public/dashboard',{recursive:true});
-for (const [name,markup] of Object.entries({hero,'hero-compact':header(true),stats,languages:language,activity,skills})) await writeFile(`showcase/public/dashboard/${name}.svg`,markup);
+for (const [name,markup] of Object.entries({hero,'hero-compact':compactHero,stats,languages:language,activity,skills})) await writeFile(`showcase/public/dashboard/${name}.svg`,markup);
 console.log(`Rendered dashboard from GitHub: ${calendar.totalContributions} contributions, ${repos.length} repositories`);

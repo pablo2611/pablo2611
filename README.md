@@ -1,4 +1,4 @@
-<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg?v=3" width="100%" alt="Pablo Sánchez · Desarrollador full stack · UTP · Panamá" /></a>
+<a href="https://pablo-sanchez-portafolio.vercel.app"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-hero.svg?v=4" width="100%" alt="Pablo Sánchez · Desarrollador full stack · UTP · Panamá" /></a>
 
 <p align="center">
   <a href="https://pablo-sanchez-portafolio.vercel.app"><img src="assets/buttons/web.svg" alt="Portafolio · Web" /></a>
@@ -7,13 +7,13 @@
 </p>
 
 <p align="center">
-  <img src="assets/areas-web.svg" width="388" alt="Frontend y 3D · Backend y APIs" />&#8203;<img src="assets/areas-systems.svg" width="388" alt="Bots e IA · Linux y VPS" />
+  <img src="assets/areas-web.svg?v=2" width="388" alt="Frontend y 3D · Backend y APIs" />&#8203;<img src="assets/areas-systems.svg?v=2" width="388" alt="Bots e IA · Linux y VPS" />
 </p>
 
 ## Proyectos destacados
 
 <p align="center">
-  <a href="https://telurica.vercel.app"><img src="assets/telurica.webp" width="388" alt="Telúrica · Explora la actividad sísmica de Panamá. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/galaxy-explorer-3d/"><img src="assets/galaxy-explorer-3d.webp" width="388" alt="Galaxy Explorer · Recorre el sistema solar en 3D. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/aerion/"><img src="assets/aerion.webp" width="388" alt="AERION · Personaliza un auto en tiempo real. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/forma-studio/"><img src="assets/forma-studio.webp" width="388" alt="Forma Studio · Descubre una galería de arte digital. Abrir demo" /></a>
+  <a href="https://telurica.vercel.app"><img src="assets/motion-telurica.svg" width="388" alt="Telúrica · Explora la actividad sísmica de Panamá. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/galaxy-explorer-3d/"><img src="assets/motion-galaxy-explorer-3d.svg" width="388" alt="Galaxy Explorer · Recorre el sistema solar en 3D. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/aerion/"><img src="assets/motion-aerion.svg" width="388" alt="AERION · Personaliza un auto en tiempo real. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/forma-studio/"><img src="assets/motion-forma-studio.svg" width="388" alt="Forma Studio · Descubre una galería de arte digital. Abrir demo" /></a>
 </p>
 
 <p align="center">
@@ -26,18 +26,18 @@
 ## Actividad y tecnologías
 
 <p align="center">
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-stats.svg?v=56e403b34688" width="380" alt="Actividad anual, repositorios públicos propios y estrellas" /></a> &nbsp;
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-languages.svg?v=56e403b34688" width="380" alt="Cinco lenguajes principales por tamaño de código" /></a>
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-stats.svg?v=732c244966c1" width="380" alt="Actividad anual, repositorios públicos propios y estrellas" /></a> &nbsp;
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-languages.svg?v=732c244966c1" width="380" alt="Cinco lenguajes principales por tamaño de código" /></a>
 </p>
 <p align="center">
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-activity.svg?v=56e403b34688" width="380" alt="Contribuciones diarias durante los últimos 30 días" /></a> &nbsp;
-  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-skills.svg?v=56e403b34688" width="380" alt="Web con React, TypeScript y Three.js. Bots con Python, Telegram y n8n. Servidores con Linux, Docker y NGINX." /></a>
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-activity.svg?v=732c244966c1" width="380" alt="Contribuciones diarias durante los últimos 30 días" /></a> &nbsp;
+  <a href="https://pablo2611.github.io/pablo2611/"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-skills.svg?v=732c244966c1" width="380" alt="Web con React, TypeScript y Three.js. Bots con Python, Telegram y n8n. Servidores con Linux, Docker y NGINX." /></a>
 </p>
 
 <a href="https://github.com/pablo2611?tab=overview"><img src="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap.svg?v=ce8507e16c4e" width="100%" alt="Calendario de contribuciones en GitHub y totales de los últimos 7 y 30 días" /></a>
 
 <p align="center">
-  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=d9dcc8b2d20a"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
+  <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/dashboard-mobile.svg?v=eba98ef6c42e"><img src="assets/buttons/compact.svg" alt="Panel · Compacto" /></a>
   <a href="https://raw.githubusercontent.com/pablo2611/pablo2611/main/assets/activity-heatmap-mobile.svg?v=369c3cb4b926"><img src="assets/buttons/calendar.svg" alt="Calendario · 26 semanas" /></a>
 </p>
 

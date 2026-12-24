@@ -1,4 +1,12 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="372" height="108" viewBox="0 0 372 108" role="img"><title>Frontend y 3D · Backend y APIs</title>
+<style>@media(prefers-reduced-motion:no-preference){
+    .plate{animation:separate 7s cubic-bezier(.77,0,.175,1) infinite}
+    .middle{animation:split 7s cubic-bezier(.77,0,.175,1) infinite}
+    .read{animation:read 3.5s ease-in-out infinite}
+    @keyframes separate{0%,100%{transform:translateY(5px)}50%{transform:translateY(-6px)}}
+    @keyframes split{0%,100%{transform:translateY(2.5px)}50%{transform:translateY(-3px)}}
+    @keyframes read{0%,60%,100%{opacity:.25}25%{opacity:1;transform:translateY(-2px)}}
+}</style>
 <svg x="0" xmlns="http://www.w3.org/2000/svg" width="186" height="108" viewBox="0 0 186 108" role="img">
 <title>Frontend y 3D</title>
 <defs>
@@ -8,7 +16,7 @@
 </defs>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="#0d192a" stroke="#283d58"/>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="url(#bg0)"/>
-<g transform="translate(69 15)"><g transform="translate(0 20)"><path d="M1 12 24 1 47 12v4L24 28 1 16Z" fill="url(#side0)"/><path d="M1 12 24 1 47 12 24 24Z" fill="url(#face0)" stroke="#c1f5ff" stroke-width=".7"/></g><g transform="translate(0 12)"><path d="M1 12 24 1 47 12v4L24 28 1 16Z" fill="url(#side0)"/><path d="M1 12 24 1 47 12 24 24Z" fill="url(#face0)" stroke="#c1f5ff" stroke-width=".7"/></g><g transform="translate(0 4)"><path d="M1 12 24 1 47 12v4L24 28 1 16Z" fill="url(#side0)"/><path d="M1 12 24 1 47 12 24 24Z" fill="url(#face0)" stroke="#c1f5ff" stroke-width=".7"/></g><path d="m16 16 8-4 8 4-8 4Z" fill="#e4faff"/></g>
+<g transform="translate(69 15)"><g transform="translate(0 20)"><path d="M1 12 24 1 47 12v4L24 28 1 16Z" fill="url(#side0)"/><path d="M1 12 24 1 47 12 24 24Z" fill="url(#face0)" stroke="#c1f5ff" stroke-width=".7"/></g><g class="middle"><g transform="translate(0 12)"><path d="M1 12 24 1 47 12v4L24 28 1 16Z" fill="url(#side0)"/><path d="M1 12 24 1 47 12 24 24Z" fill="url(#face0)" stroke="#c1f5ff" stroke-width=".7"/></g></g><g class="plate"><g transform="translate(0 4)"><path d="M1 12 24 1 47 12v4L24 28 1 16Z" fill="url(#side0)"/><path d="M1 12 24 1 47 12 24 24Z" fill="url(#face0)" stroke="#c1f5ff" stroke-width=".7"/></g><path d="m16 16 8-4 8 4-8 4Z" fill="#e4faff"/></g></g>
 <text x="93" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#edf6ff">Frontend y 3D</text>
 </svg>
 <svg x="186" xmlns="http://www.w3.org/2000/svg" width="186" height="108" viewBox="0 0 186 108" role="img">
@@ -20,7 +28,7 @@
 </defs>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="#0d192a" stroke="#283d58"/>
 <rect x="5" y="5" width="176" height="98" rx="14" fill="url(#bg1)"/>
-<g transform="translate(69 15)"><g transform="translate(0 29)"><path d="M4 6v7a20 7 0 0 0 40 0V6Z" fill="url(#side1)"/><ellipse cx="24" cy="7" rx="20" ry="7" fill="url(#face1)" stroke="#d1dcff" stroke-width=".7"/><circle cx="35" cy="15" r="1.4" fill="white"/></g><g transform="translate(0 17)"><path d="M4 6v7a20 7 0 0 0 40 0V6Z" fill="url(#side1)"/><ellipse cx="24" cy="7" rx="20" ry="7" fill="url(#face1)" stroke="#d1dcff" stroke-width=".7"/><circle cx="35" cy="15" r="1.4" fill="white"/></g><g transform="translate(0 5)"><path d="M4 6v7a20 7 0 0 0 40 0V6Z" fill="url(#side1)"/><ellipse cx="24" cy="7" rx="20" ry="7" fill="url(#face1)" stroke="#d1dcff" stroke-width=".7"/><circle cx="35" cy="15" r="1.4" fill="white"/></g></g>
+<g transform="translate(69 15)"><g transform="translate(0 29)"><path d="M4 6v7a20 7 0 0 0 40 0V6Z" fill="url(#side1)"/><ellipse cx="24" cy="7" rx="20" ry="7" fill="url(#face1)" stroke="#d1dcff" stroke-width=".7"/><circle class="read" style="animation-delay:-0.4s" cx="35" cy="15" r="1.85" fill="white"/></g><g transform="translate(0 17)"><path d="M4 6v7a20 7 0 0 0 40 0V6Z" fill="url(#side1)"/><ellipse cx="24" cy="7" rx="20" ry="7" fill="url(#face1)" stroke="#d1dcff" stroke-width=".7"/><circle class="read" style="animation-delay:-0.8s" cx="35" cy="15" r="1.85" fill="white"/></g><g transform="translate(0 5)"><path d="M4 6v7a20 7 0 0 0 40 0V6Z" fill="url(#side1)"/><ellipse cx="24" cy="7" rx="20" ry="7" fill="url(#face1)" stroke="#d1dcff" stroke-width=".7"/><circle class="read" style="animation-delay:-1.2000000000000002s" cx="35" cy="15" r="1.85" fill="white"/></g></g>
 <text x="93" y="86" text-anchor="middle" font-family="Arial,sans-serif" font-size="16" font-weight="bold" fill="#edf6ff">Backend y APIs</text>
 </svg>
 </svg>
