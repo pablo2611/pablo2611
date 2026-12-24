@@ -11,12 +11,7 @@ Soy estudiante de Ingeniería de Software en la UTP, Panamá. Me gusta convertir
 ## Proyectos destacados
 
 <p align="center">
-  <a href="https://telurica.vercel.app"><img src="assets/telurica.webp" width="380" alt="Telúrica · Sismos de Panamá en mapas interactivos. Abrir demo" /></a> &nbsp;
-  <a href="https://pablo2611.github.io/galaxy-explorer-3d/"><img src="assets/galaxy-explorer-3d.webp" width="380" alt="Galaxy Explorer · Un recorrido 3D por el sistema solar. Abrir demo" /></a>
-</p>
-<p align="center">
-  <a href="https://pablo2611.github.io/aerion/"><img src="assets/aerion.webp" width="380" alt="AERION · Diseño y personalización de un auto en 3D. Abrir demo" /></a> &nbsp;
-  <a href="https://pablo2611.github.io/forma-studio/"><img src="assets/forma-studio.webp" width="380" alt="Forma Studio · Escultura digital y cine en la web. Abrir demo" /></a>
+  <a href="https://telurica.vercel.app"><img src="assets/telurica.webp" width="388" alt="Telúrica · Explora la actividad sísmica de Panamá. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/galaxy-explorer-3d/"><img src="assets/galaxy-explorer-3d.webp" width="388" alt="Galaxy Explorer · Recorre el sistema solar en 3D. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/aerion/"><img src="assets/aerion.webp" width="388" alt="AERION · Personaliza un auto en tiempo real. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/forma-studio/"><img src="assets/forma-studio.webp" width="388" alt="Forma Studio · Descubre una galería de arte digital. Abrir demo" /></a>
 </p>
 
 <p align="center">
