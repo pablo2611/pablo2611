@@ -13,13 +13,13 @@
 ## Proyectos destacados
 
 <p align="center">
-  <a href="https://telurica.vercel.app"><img src="assets/motion-telurica.svg" width="388" alt="Telúrica · Explora la actividad sísmica de Panamá. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/galaxy-explorer-3d/"><img src="assets/motion-galaxy-explorer-3d.svg" width="388" alt="Galaxy Explorer · Recorre el sistema solar en 3D. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/aerion/"><img src="assets/motion-aerion.svg" width="388" alt="AERION · Personaliza un auto en tiempo real. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/forma-studio/"><img src="assets/motion-forma-studio.svg" width="388" alt="Forma Studio · Descubre una galería de arte digital. Abrir demo" /></a>
+  <a href="https://telurica.vercel.app"><img src="assets/motion-telurica.svg" width="388" alt="Telúrica · Explora la actividad sísmica de Panamá. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/galaxy-explorer-3d/"><img src="assets/motion-galaxy-explorer-3d.svg" width="388" alt="Galaxy Explorer · Recorre el sistema solar en 3D. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/model-3/"><img src="assets/motion-model-3.svg" width="388" alt="Model 3 · Ábrelo, cárgalo y condúcelo en 3D. Abrir demo" /></a>&#8203;<a href="https://pablo2611.github.io/forma-studio/"><img src="assets/motion-forma-studio.svg" width="388" alt="Forma Studio · Descubre una galería de arte digital. Abrir demo" /></a>
 </p>
 
 <p align="center">
   <a href="https://github.com/pablo2611/telurica"><img src="assets/buttons/telurica.svg" alt="Telúrica · Código" /></a>
   <a href="https://github.com/pablo2611/galaxy-explorer-3d"><img src="assets/buttons/galaxy-explorer-3d.svg" alt="Galaxy Explorer · Código" /></a>
-  <a href="https://github.com/pablo2611/aerion"><img src="assets/buttons/aerion.svg" alt="AERION · Código" /></a>
+  <a href="https://github.com/pablo2611/model-3"><img src="assets/buttons/model-3.svg" alt="Model 3 · Código" /></a>
   <a href="https://github.com/pablo2611/forma-studio"><img src="assets/buttons/forma-studio.svg" alt="Forma Studio · Código" /></a>
 </p>
 

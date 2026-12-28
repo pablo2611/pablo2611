@@ -63,8 +63,8 @@ const stations: Station[] = [
     title: 'Interfaces con intención',
     label: 'React / Three.js',
     detail: 'Experiencias web donde interacción, ritmo y rendimiento llevan la misma dirección.',
-    href: 'https://pablo2611.github.io/aerion/',
-    action: 'Explorar AERION',
+    href: 'https://pablo2611.github.io/model-3/',
+    action: 'Explorar Model 3',
     icon: Code2,
   },
 ];

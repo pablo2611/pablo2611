@@ -4,9 +4,9 @@ import { SpotlightCard } from '../components/spotlight-card';
 
 const experiences = [
   {
-    id: 'aerion',
-    name: 'AERION',
-    description: 'Conducción 3D, personalización de color y sonido.',
+    id: 'model-3',
+    name: 'Model 3',
+    description: 'Ábrelo, cárgalo y condúcelo en 3D, con sonido.',
     spotlight: '#5fc9ef55',
   },
   {

@@ -43,23 +43,17 @@ const cases = {
         </g>
       </g>`
   },
-  'aerion': {
-    title:'AERION · Personalización de un auto 3D',
+  'model-3': {
+    title:'Model 3 · Un coche eléctrico en 3D',
     css:`
-      .glint {animation:glint 7s ease-in-out -1.4s infinite}
-      .light {animation:light 7s ease-in-out -1.4s infinite}
-      @keyframes glint {0%,12%{transform:translateX(-190px)}70%,100%{transform:translateX(460px)}}
-      @keyframes light {0%,23%,82%,100%{opacity:0}46%,60%{opacity:.92}}`,
+      .rain {animation:rain 1.1s linear infinite}
+      .beam {animation:beam 6s ease-in-out infinite}
+      @keyframes rain {from{transform:translateY(-170px)}to{transform:translateY(170px)}}
+      @keyframes beam {0%,100%{opacity:.25}45%,60%{opacity:.95}}`,
     art:`
-      <defs>
-        <linearGradient id="polish"><stop stop-color="white" stop-opacity="0"/><stop offset=".6" stop-color="#ffc8ae" stop-opacity=".28"/><stop offset=".62" stop-color="white" stop-opacity=".35"/><stop offset="1" stop-color="white" stop-opacity="0"/></linearGradient>
-        <clipPath id="paint"><path d="M8 8H78L108 55Q201 143 304 71L279 8H317Q390 77 365 120Q291 207 130 152L100 80L83 110Z"/></clipPath>
-      </defs>
-      <g clip-path="url(#paint)"><g class="glint"><path d="M55 0H139L75 179H-9Z" fill="url(#polish)"/></g></g>
-      <g class="light" stroke-linecap="round" fill="none">
-        <path d="M167 135Q207 146 253 144M343 105L354 91" stroke="#ffc8a7" stroke-width="6" opacity=".24"/>
-        <path d="M164 134Q207 146 253 144M343 105L354 91" stroke="#fff3df" stroke-width="1.6"/>
-      </g>`
+      <defs><radialGradient id="lamp"><stop stop-color="white"/><stop offset=".3" stop-color="#dcecff" stop-opacity=".6"/><stop offset="1" stop-color="#dcecff" stop-opacity="0"/></radialGradient></defs>
+      <g class="beam"><ellipse cx="78" cy="75" rx="34" ry="12" fill="url(#lamp)"/><ellipse cx="146" cy="77" rx="24" ry="9" fill="url(#lamp)"/></g>
+      ${[[24,0],[61,.55],[97,.2],[133,.8],[171,.35],[206,.95],[243,.1],[281,.65],[317,.3],[352,.85],[374,.5]].map(([x,t])=>`<path class="rain" style="animation-delay:-${t}s" d="M${x} 60v${16+x%9}" stroke="#dbe9f7" stroke-opacity=".5" stroke-width=".8"/>`).join('')}`
   },
   'forma-studio': {
     title:'Forma Studio · Arte digital y cine',

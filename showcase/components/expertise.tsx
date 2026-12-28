@@ -28,7 +28,7 @@ function FlowScene({animate}:{animate:boolean}) {
 const areas=[
   {id:'infraestructura',title:'Infraestructura',headline:<>Una base sólida.<br/>Sin fricción.</>,tech:'Linux / VPS · Cloud',copy:'Despliegue, contenedores y monitorización.',action:'Ver ServerDock',url:'https://github.com/pablo2611/serverdock',detail:['SSH · Docker · Nginx','Servicios, logs y procesos persistentes'],icon:Server},
   {id:'automatizacion',title:'Automatización e IA',headline:<>Cada conexión,<br/>una posibilidad.</>,tech:'Python · Telegram · n8n',copy:'Bots, APIs y flujos entre servicios.',action:'Explorar integraciones',url:'https://github.com/pablo2611?tab=repositories',detail:['Bot API · Webhooks · Async','Contexto, herramientas y comunicaciones'],icon:Workflow},
-  {id:'web',title:'Web interactiva',headline:<>Del código<br/>a la experiencia.</>,tech:'React · TypeScript · Three.js',copy:'Interfaces 3D, diseño y rendimiento.',action:'Explorar AERION',url:'https://pablo2611.github.io/aerion/',detail:['Experiencias 3D · React · TypeScript','Diseño, movimiento y rendimiento'],icon:Code2}
+  {id:'web',title:'Web interactiva',headline:<>Del código<br/>a la experiencia.</>,tech:'React · TypeScript · Three.js',copy:'Interfaces 3D, diseño y rendimiento.',action:'Explorar Model 3',url:'https://pablo2611.github.io/model-3/',detail:['Experiencias 3D · React · TypeScript','Diseño, movimiento y rendimiento'],icon:Code2}
 ];
 function ExpertiseCard({index,compact,playing}:{index:number,compact:boolean,playing:boolean}) {
   const area=areas[index]; const {ref,visible,motion:prefersMotion}=useScene();
